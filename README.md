@@ -6,13 +6,14 @@ projects over the years inside and outside KDE. Check out my blog to find out mo
 
 #### 🔭 Latest releases I've contributed to on GitHub
 
+- [nextcloud/desktop](https://github.com/nextcloud/desktop) ([v34.0.8](https://github.com/nextcloud/desktop/releases/tag/v34.0.8), 1 day ago) - 💻 Desktop sync client for Nextcloud
 
 #### 🌱 What I'm currently working on
 
+- [nextcloud/desktop](https://github.com/nextcloud/desktop) - 💻 Desktop sync client for Nextcloud (today)
 - [KDE/kpop](https://github.com/KDE/kpop) - Library providing a job-based API for interacting with a POP3 server. (3 weeks ago)
 - [KDE/kdav](https://github.com/KDE/kdav) - DAV protocol implementation with KJobs (2 months ago)
 - [KDE/akonadi-e2e-tests](https://github.com/KDE/akonadi-e2e-tests) - Test suite for end-to-end testing of Akonadi Resources against real servers. (3 months ago)
-- [KDE/kdepim-runtime](https://github.com/KDE/kdepim-runtime) - Akonadi agents and resources (4 months ago)
 - [KDE/akonadi](https://github.com/KDE/akonadi) - Cross-desktop storage service for PIM data providing concurrent access (4 months ago)
 
 #### 📜 My recent blog posts
