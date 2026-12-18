@@ -6,7 +6,7 @@ projects over the years inside and outside KDE. Check out my blog to find out mo
 
 #### 🔭 Latest releases I've contributed to on GitHub
 
-- [nextcloud/desktop](https://github.com/nextcloud/desktop) ([v34.0.8](https://github.com/nextcloud/desktop/releases/tag/v34.0.8), 2 days ago) - 💻 Desktop sync client for Nextcloud
+- [nextcloud/desktop](https://github.com/nextcloud/desktop) ([v35.1.0-rc2](https://github.com/nextcloud/desktop/releases/tag/v35.1.0-rc2), today) - 💻 Desktop sync client for Nextcloud
 
 #### 🌱 What I'm currently working on
 
@@ -18,11 +18,11 @@ projects over the years inside and outside KDE. Check out my blog to find out mo
 
 #### 📜 My recent blog posts
 
+- [Web Review, Week 2026-51](https://ervin.ipsquad.net/blog/2026/12/18/web-review-week-2026-51/) (today)
 - [Web Review, Week 2026-50](https://ervin.ipsquad.net/blog/2026/12/11/web-review-week-2026-50/) (1 week ago)
 - [Web Review, Week 2026-49](https://ervin.ipsquad.net/blog/2026/12/04/web-review-week-2026-49/) (2 weeks ago)
 - [Web Review, Week 2026-48](https://ervin.ipsquad.net/blog/2026/11/27/web-review-week-2026-48/) (3 weeks ago)
 - [Web Review, Week 2026-47](https://ervin.ipsquad.net/blog/2026/11/20/web-review-week-2026-47/) (4 weeks ago)
-- [Web Review, Week 2026-46](https://ervin.ipsquad.net/blog/2026/11/13/web-review-week-2026-46/) (1 month ago)
 
 #### 👯 Check out some of my recent followers
 
