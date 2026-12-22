@@ -6,7 +6,7 @@ projects over the years inside and outside KDE. Check out my blog to find out mo
 
 #### 🔭 Latest releases I've contributed to on GitHub
 
-- [nextcloud/desktop](https://github.com/nextcloud/desktop) ([v35.1.0-rc3](https://github.com/nextcloud/desktop/releases/tag/v35.1.0-rc3), today) - 💻 Desktop sync client for Nextcloud
+- [nextcloud/desktop](https://github.com/nextcloud/desktop) ([v35.0.7](https://github.com/nextcloud/desktop/releases/tag/v35.0.7), today) - 💻 Desktop sync client for Nextcloud
 
 #### 🌱 What I'm currently working on
 
