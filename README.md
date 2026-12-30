@@ -12,13 +12,13 @@ projects over the years inside and outside KDE. Check out my blog to find out mo
 
 - [KDE/kpop](https://github.com/KDE/kpop) - Library providing a job-based API for interacting with a POP3 server. (1 week ago)
 - [nextcloud/desktop](https://github.com/nextcloud/desktop) - 💻 Desktop sync client for Nextcloud (1 week ago)
-- [KDE/akonadi-e2e-tests](https://github.com/KDE/akonadi-e2e-tests) - Test suite for end-to-end testing of Akonadi Resources against real servers. (3 weeks ago)
+- [KDE/akonadi-e2e-tests](https://github.com/KDE/akonadi-e2e-tests) - Test suite for end-to-end testing of Akonadi Resources against real servers. (4 weeks ago)
 - [KDE/kdav](https://github.com/KDE/kdav) - DAV protocol implementation with KJobs (2 months ago)
 - [KDE/akonadi](https://github.com/KDE/akonadi) - Cross-desktop storage service for PIM data providing concurrent access (4 months ago)
 
 #### 📜 My recent blog posts
 
-- [Web Review, Week 2026-52, XMas edition](https://ervin.ipsquad.net/blog/2026/12/25/web-review-week-2026-52/) (4 days ago)
+- [Web Review, Week 2026-52, XMas edition](https://ervin.ipsquad.net/blog/2026/12/25/web-review-week-2026-52/) (5 days ago)
 - [Web Review, Week 2026-51](https://ervin.ipsquad.net/blog/2026/12/18/web-review-week-2026-51/) (1 week ago)
 - [Web Review, Week 2026-50](https://ervin.ipsquad.net/blog/2026/12/11/web-review-week-2026-50/) (2 weeks ago)
 - [Web Review, Week 2026-49](https://ervin.ipsquad.net/blog/2026/12/04/web-review-week-2026-49/) (3 weeks ago)
